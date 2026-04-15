@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.INTERNSHIPPORTAL" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/maroon_dark</item>
+        <item name="colorPrimaryDark">@color/maroon_dark</item>
+        <item name="colorAccent">@color/cream_background</item>
+    </style>
+</resources>

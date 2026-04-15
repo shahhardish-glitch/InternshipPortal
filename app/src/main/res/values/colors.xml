@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_maroon">#4A0404</color>
+    <color name="bg_maroon_dark">#330202</color>
+    <color name="maroon_dark">#330202</color>
+    <color name="maroon_light">#701212</color>
+    <color name="glass_white">#26FFFFFF</color>
+    <color name="glass_maroon">#406A0E29</color>
+    <color name="brand_glass_bg">#26FFFFFF</color>
+    <color name="brand_cream">#F5E6BE</color>
+    <color name="cream_background">#F5E6BE</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_grey">#BDBDBD</color>
+    <color name="text_hint">#80FFFFFF</color>
+    <color name="text_dark">#330202</color>
+    <color name="text_light">#BDBDBD</color>
+    <color name="card_background">#26FFFFFF</color>
+    <color name="dark_card_background">#1A1A1A</color>
+    <color name="gray">#BDBDBD</color>
+
+    <color name="brand_maroon_dark">#330202</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="status_applied">#3498DB</color>
+    <color name="status_interviewing">#F1C40F</color>
+    <color name="status_offer">#2ECC71</color>
+    <color name="status_hired">#27AE60</color>
+    <color name="status_rejected">#E74C3C</color>
+
+    <color name="ic_launcher_background">#6B0F1A</color>
+</resources>
