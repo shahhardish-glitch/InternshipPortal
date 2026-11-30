@@ -1,9 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.legacyKapt)
     alias(libs.plugins.kotlin.compose)
-    id("kotlin-kapt")
-    // alias(libs.plugins.google.services) // Disabled because google-services.json is missing
+    alias(libs.plugins.google.services)
 }
 
 android {
@@ -32,9 +31,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
-    }
-    kotlinOptions {
-        jvmTarget = "11"
     }
     buildFeatures {
         compose = true
@@ -65,10 +61,11 @@ dependencies {
     implementation("androidx.compose.ui:ui-text-google-fonts:1.7.6")
 
     // Room
-    val room_version = "2.6.1"
+    val room_version = "2.8.5"
     implementation("androidx.room:room-runtime:$room_version")
     implementation("androidx.room:room-ktx:$room_version")
     kapt("androidx.room:room-compiler:$room_version")
+    implementation("org.jetbrains.kotlinx:kotlinx-metadata-jvm:0.9.0")
 
     // Firebase (Dependencies kept, but plugin disabled)
     implementation(platform(libs.firebase.bom))

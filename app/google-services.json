@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "347998524893",
+    "project_id": "internship-portal-7ba0f",
+    "storage_bucket": "internship-portal-7ba0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347998524893:android:1fb888c7721e4a6630d234",
+        "android_client_info": {
+          "package_name": "com.example.internshipportal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "347998524893-hv0qnjl4np6tb18q0vqi2gcvmohc2osf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCenI5GJ8QqM_qNnSMf7t6gxfEZ6dIgvz8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "347998524893-hv0qnjl4np6tb18q0vqi2gcvmohc2osf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
